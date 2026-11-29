@@ -1,0 +1,14 @@
+{
+  "name": "calendario-studenti-decio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Calendario degli eventi della scuola per studenti e docenti",
+  "author": "Luca Giobini",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.js",
+    "start": "node scripts/build.mjs && npx --yes serve dist"
+  }
+}

@@ -1,0 +1,10 @@
+Data,Data fine,Inizio,Fine,Titolo,Categoria,Classi,Luogo,Stato,Note
+01/12/2026,,10:00,12:00,Incontro AVIS,Incontro,4AS 4BS,Aula magna,Confermato,Evento di esempio
+03/12/2026,,,,Uscita didattica,Uscita,2AC,Fuori sede,Confermato,Evento di esempio
+09/12/2026,,08:10,10:10,Assemblea d'istituto,Assemblea,tutte,Palestrina,Confermato,Evento di esempio
+11/12/2026,,,,Giornata a tema,Giornata a tema,tutte,Teatro Crystal,Confermato,Evento di esempio
+11/12/2026,,09:00,11:00,Orientamento universitario,Incontro,5AS 5BS,Aula magna,Confermato,"Evento di esempio, in sovrapposizione con la giornata a tema"
+14/12/2026,,10:00,12:00,Spettacolo in inglese,Incontro,terze,Teatro Crystal,Provvisorio,Evento di esempio
+17/12/2026,,11:00,13:00,Tornei sportivi,Evento studenti,triennio,Palestrina,Confermato,Evento di esempio
+19/12/2026,,,,Festa di Natale,Evento studenti,,,Provvisorio,Evento di esempio
+15/01/2027,17/01/2027,,,Viaggio di istruzione,Uscita,5AC 5BS,Fuori sede,Confermato,Evento di esempio
