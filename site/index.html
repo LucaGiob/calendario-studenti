@@ -60,12 +60,12 @@
     <form class="card" id="verifica" novalidate>
       <h3>Controlla una data</h3>
       <p class="muted">Prima di fissare un'attività, controlla che classi e luogo siano liberi.</p>
+      <label class="field">Giorno<input type="date" name="data" required></label>
       <div class="grid2">
-        <label class="field">Giorno<input type="date" name="data" required></label>
-        <label class="field">Classi<input name="classi" placeholder="es. 3AS 3BS, quinte" autocomplete="off"></label>
         <label class="field">Dalle<input type="time" name="inizio"></label>
         <label class="field">Alle<input type="time" name="fine"></label>
       </div>
+      <label class="field">Classi<input name="classi" placeholder="es. 3AS 3BS, quinte" autocomplete="off"></label>
       <label class="field">Luogo<input name="luogo" placeholder="es. Teatro Crystal" list="luoghi" autocomplete="off"></label>
       <datalist id="luoghi"></datalist>
       <button type="submit" class="btn btn-green">Verifica</button>

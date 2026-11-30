@@ -51,7 +51,11 @@ button, input, select { font: inherit; color: inherit; }
 .nav h2 { font-size: clamp(22px, 3vw, 30px); min-width: 7.5em; text-align: center; }
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .field-inline { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
-select, input { min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--campo); background: var(--bianco); font-size: 15px; width: 100%; }
+select, input { height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--campo); background: var(--bianco); font-size: 16px; width: 100%; min-width: 0; margin: 0; }
+/* Safari dà a data e ora una larghezza minima propria e un'altezza diversa: si azzerano */
+input[type="date"], input[type="time"] { -webkit-appearance: none; appearance: none; display: block; line-height: 42px; text-align: left; }
+input::-webkit-date-and-time-value { text-align: left; margin: 0; }
+input::-webkit-datetime-edit { padding: 0; }
 .field-inline select { width: auto; }
 .seg { display: flex; background: #E8E2D3; border-radius: 12px; padding: 3px; }
 .seg button { min-height: 38px; padding: 0 16px; border: 0; border-radius: 10px; background: transparent; font-weight: 600; font-size: 14px; cursor: pointer; }
